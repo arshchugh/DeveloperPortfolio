@@ -1,29 +1,26 @@
-# Progress Tracker
+# Coding Platform Progress Tracker
 
-## Current Learning
+## HackerRank
 
-- Python fundamentals
-- Git and GitHub
-- Linux basics
+- Profile: [HackerRank](https://www.hackerrank.com/profile/arshchugh1945)
+- Problems Solved: 3
+- Python Basic Skill Test: Not Passed
+- Certificate: Not Earned
 
-## Projects
+## LeetCode
 
-- [CSE103 Lab](https://github.com/arshchugh/cse103-lab-LAB3)
-- [Python Lab](https://github.com/arshchugh/Lab4-Python)
+- Profile: [LeetCode](https://leetcode.com/u/arshchugh/)
+- Problems Attempted: 2
+- Problems Solved: 2
+- Easy: 2
+- Medium: 0
+- Problems:
+  - Two Sum (#1)
+  - Palindrome Number (#9)
 
-## Coding Platform Progress
+## freeCodeCamp
 
-### HackerRank
-- Python Introduction problems solved: 3
-- Python Basic Skill Test: Submitted — result to be verified
-- Certificate: Pending
-
-### LeetCode
-- Two Sum (#1): Completed
-- Palindrome Number (#9): Completed
-- Total problems solved: 2
-
-### freeCodeCamp
-- Responsive Web Design: In progress
-- Cat Photo App: In progress
+- Profile: [freeCodeCamp](https://www.freecodecamp.org/fcc-007fc86f-7a3d-41e2-b78e-1e9e222f7d49)
+- Certification: Responsive Web Design
+- Cat Photo App: Completed
 - Cafe Menu: Pending
