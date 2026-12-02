@@ -33,3 +33,11 @@ This document contains the system information collected using Linux commands in 
 ## Conclusion
 
 The system information was successfully collected using Linux commands in an Ubuntu-based GitHub Codespaces environment. These specifications describe the virtual machine used for this assignment.
+
+## Purpose of System Commands
+
+- `lscpu` displays CPU details.
+- `free -h` displays memory usage.
+- `lsblk` displays storage devices.
+- `uname -a` displays kernel and system information.
+- `cat /etc/os-release` displays operating system details.
