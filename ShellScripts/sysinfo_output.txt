@@ -1,0 +1,23 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Arsh Chugh
+Roll Number: 2601010129
+Date: Wed Dec  2 12:50:29 UTC 2026
+
+--------- CPU INFORMATION ----------
+CPU Model: AMD EPYC 9V74 80-Core Processor
+Number of CPU cores (logical): 2
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.8Gi
+Used Memory: 2.1Gi
+
+---------- TOP 3 PROCESSES BY CPU ----------
+    PID COMMAND         %CPU
+   6819 MainThread       1.9
+   1762 MainThread       0.4
+   1862 MainThread       0.2
+
+Report generated successfully.
+==========================================
