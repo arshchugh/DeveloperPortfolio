@@ -27,6 +27,11 @@ Welcome to my Developer Portfolio. This repository contains my CSE learning jour
 4. **Portfolio/** — Resume and professional portfolio documents.
 
 ---
+## API Files
+
+- [GitHub profile response](API/github_profile.json)
+- [JSONPlaceholder sample posts](API/sample_posts.json)
+- [API interaction summary](API/api_summary.md)
 
 ## Current Skills
 
