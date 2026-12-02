@@ -4,12 +4,27 @@
 
 ---
 
+## Introduction
+
+Welcome to my Developer Portfolio. This repository contains my CSE learning journey, Linux practicals, shell scripting tasks, API exercises, and portfolio projects.
+
+---
+
 ## Repository Index
 
-| Repository | Description | Tech Stack | Status |
+| **Repository** | **Description** | **Tech Stack** | **Status** |
 |---|---|---|---|
 | [cse103-lab-LAB3](https://github.com/arshchugh/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/arshchugh/developer-portfolio) | This portfolio index | Markdown | Active |
+| [DeveloperPortfolio](https://github.com/arshchugh/DeveloperPortfolio) | My developer portfolio | Markdown, HTML, CSS | Active |
+
+---
+
+## Portfolio Sections
+
+1. **Linux/** — Linux commands and system information.
+2. **ShellScripts/** — Bash scripts and automation tasks.
+3. **API/** — REST API interaction and JSON responses.
+4. **Portfolio/** — Resume and professional portfolio documents.
 
 ---
 
@@ -25,8 +40,21 @@ Git / GitHub [█████░░░░░] 50%
 
 ## Learning Roadmap
 
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
+See [LEARNING_ROADMAP.md](https://github.com/arshchugh/DeveloperPortfolio/blob/main/LEARNING_ROADMAP.md) for my full 6-semester plan.
 
 ## Progress Tracker
 
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+See [PROGRESS.md](https://github.com/arshchugh/DeveloperPortfolio/blob/main/PROGRESS.md) for coding platform progress.
+
+---
+
+## Screenshots
+
+The Screenshots/ folder contains screenshots showing practical work and task execution.
+
+---
+
+## My Profiles
+
+- **GitHub:** https://github.com/arshchugh
+- **LinkedIn:** https://www.linkedin.com/in/arsh-chugh-543785430/
