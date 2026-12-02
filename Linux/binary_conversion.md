@@ -1,30 +1,40 @@
-# Binary Number Conversion
+# Binary Number Representation
 
-## Aim
-To convert a decimal number into its binary equivalent using the repeated division method.
+## 1. Decimal 75 to Binary
 
-## Example: Convert Decimal 25 into Binary
-
-Divide the decimal number by 2 repeatedly and note the remainder.
+Divide the decimal number by 2 repeatedly and note each remainder.
 
 | Step | Division | Quotient | Remainder |
 |---|---|---|---|
-| 1 | 25 ÷ 2 | 12 | 1 |
-| 2 | 12 ÷ 2 | 6 | 0 |
-| 3 | 6 ÷ 2 | 3 | 0 |
-| 4 | 3 ÷ 2 | 1 | 1 |
-| 5 | 1 ÷ 2 | 0 | 1 |
+| 1 | 75 ÷ 2 | 37 | 1 |
+| 2 | 37 ÷ 2 | 18 | 1 |
+| 3 | 18 ÷ 2 | 9 | 0 |
+| 4 | 9 ÷ 2 | 4 | 1 |
+| 5 | 4 ÷ 2 | 2 | 0 |
+| 6 | 2 ÷ 2 | 1 | 0 |
+| 7 | 1 ÷ 2 | 0 | 1 |
 
-## Final Answer
+Reading the remainders from bottom to top:
 
-Read the remainders from bottom to top.
+**(75)₁₀ = (1001011)₂**
 
-**(25)₁₀ = (11001)₂**
+## 2. Binary 110101 to Decimal
 
-## Conclusion
+Using positional weights:
 
-The decimal number 25 is successfully converted into binary using the repeated division by 2 method.
+| Binary Digit | 1 | 1 | 0 | 1 | 0 | 1 |
+|---|---|---|---|---|---|---|
+| Position | 5 | 4 | 3 | 2 | 1 | 0 |
+| Weight | 32 | 16 | 8 | 4 | 2 | 1 |
 
-## Why Read Remainders from Bottom to Top?
+Calculation:
 
-In the repeated division method, each remainder represents a binary digit. The first remainder is the least significant bit, so the remainders must be read in reverse order to get the correct binary number.
+= (1 × 32) + (1 × 16) + (0 × 8) + (1 × 4) + (0 × 2) + (1 × 1)
+
+= 32 + 16 + 0 + 4 + 0 + 1
+
+**(110101)₂ = (53)₁₀**
+
+## Why Computers Use Binary
+
+Computers use binary internally because their electronic circuits can easily represent two states: ON (1) and OFF (0).
