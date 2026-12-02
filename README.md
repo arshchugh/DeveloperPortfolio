@@ -27,6 +27,7 @@ Welcome to my Developer Portfolio. This repository contains my CSE learning jour
 4. **Portfolio/** — Resume and professional portfolio documents.
 
 ---
+
 ## API Files
 
 - [GitHub profile response](API/github_profile.json)
@@ -45,17 +46,20 @@ Git / GitHub [█████░░░░░] 50%
 
 ## Learning Roadmap
 
-See [LEARNING_ROADMAP.md](https://github.com/arshchugh/DeveloperPortfolio/blob/main/LEARNING_ROADMAP.md) for my full 6-semester plan.
+See [Learning Roadmap](Portfolio/learning_roadmap.md) for my learning plan.
 
 ## Progress Tracker
 
-See [PROGRESS.md](https://github.com/arshchugh/DeveloperPortfolio/blob/main/PROGRESS.md) for coding platform progress.
+See [Progress Tracker](PROGRESS.md) for coding platform progress.
 
 ---
 
 ## Screenshots
 
-The Screenshots/ folder contains screenshots showing practical work and task execution.
+- [Backup script demonstration](Screenshots/backup_demo.png)
+- [GitHub profile](Screenshots/github_profile.png)
+- [LinkedIn profile](Screenshots/linkedin_profile.png)
+- [LinkedIn project](Screenshots/linkedin_project.png)
 
 ---
 
