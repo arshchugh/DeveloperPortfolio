@@ -25,3 +25,9 @@ The jq command extracts selected fields from the JSON response and displays them
 ## Conclusion
 
 I successfully fetched my GitHub profile data and sample posts using curl. I used jq to extract information and count the posts returned by the API.
+
+## Tools Used
+
+- **curl:** Used to send requests to the GitHub and JSONPlaceholder APIs.
+- **jq:** Used to extract selected fields and count JSON posts.
+- **JSON:** Used to store the API responses in files.
