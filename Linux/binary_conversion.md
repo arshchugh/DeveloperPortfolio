@@ -24,3 +24,7 @@ Read the remainders from bottom to top.
 ## Conclusion
 
 The decimal number 25 is successfully converted into binary using the repeated division by 2 method.
+
+## Why Read Remainders from Bottom to Top?
+
+In the repeated division method, each remainder represents a binary digit. The first remainder is the least significant bit, so the remainders must be read in reverse order to get the correct binary number.
